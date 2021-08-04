@@ -1,0 +1,1 @@
+Welcome to Azure Functions GitHub Actions
