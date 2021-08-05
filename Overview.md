@@ -13,6 +13,9 @@ In conclusion, anything that the GitHub Hosted Runners will consume is the .yml 
 ### Functions Action (GitHub Action)
 The functions action is only responsible for packaging everything from the GitHub Hosted Runners to Azure Functions on the cloud. There're a set of parameters which can be used https://github.com/Azure/functions-action#github-action-parameters. The metadata of the action are defined in **action.yml** file. This includes the entrypoint, how it looks in the marketplace, and what are the acceptable parameters.
 
+Here's the list of [release versions](https://github.com/Azure/functions-action/releases). The title of each releases does not matter, but the version tag needs to be carefully updated. Customers will use `Azure/functions-action@<version>` to fetch specific version onto their GitHub Runners.
+
+
 ### Further Reading
 - [Authoring GitHub Actions](https://docs.github.com/en/actions/creating-actions/creating-a-javascript-action)
 - [GitHub Workflow Syntax](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions)
