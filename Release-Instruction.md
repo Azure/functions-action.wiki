@@ -1,2 +1,3 @@
-[Setup Development Environment](https://github.com/Azure/functions-action/wiki/Setup-Development-Environment)
-[Release Instruction](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md)
+- [Overview](https://github.com/Azure/functions-action/wiki/Overview)
+- [Setup Development Environment](https://github.com/Azure/functions-action/wiki/Setup-Development-Environment)
+- [Release Instruction](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md)
