@@ -1,7 +1,7 @@
 ### Prerequisites
 1. Node 12.x LTS
 2. Git
-3. Read + Write + Management (E2E Secrets) access to this repository
+3. Owner-role access to this repository
 
 ### Instructions
 1. Fork this GitHub Action repository into your own namespace
