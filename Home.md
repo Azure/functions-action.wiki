@@ -1,3 +1,4 @@
 - [Overview](https://github.com/Azure/functions-action/wiki/Overview)
 - [Setup Development Environment](https://github.com/Azure/functions-action/wiki/Setup-Development-Environment)
 - [Release Instruction](https://github.com/Azure/functions-action/wiki/Release-Instruction)
+- [Tips and Hints](https://github.com/Azure/functions-action/wiki/Tips-and-Hints)
