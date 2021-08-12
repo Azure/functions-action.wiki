@@ -6,7 +6,7 @@
 1. In your own fork, build the branch with `npm install` and `npm run build`
 2. Add the built artifacts `./node_modules/` and `./lib/` into a new commit `git add .`
 3. Push the artifacts to your remote branch `git push <remote> <branch>`
-4. In function app GitHub repo. Create a workflow, `uses: <your_name_space>/functions-actions@<branch_name>`
+4. In function app GitHub repo. Create a workflow, `uses: <your_name_space>/functions-action@<branch_name>`
 5. Wait for the CI to finish
 
 ### Test E2E locally
