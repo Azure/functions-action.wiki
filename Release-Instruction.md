@@ -14,6 +14,7 @@ The GitHub Host Runners only care about your GitHub repository location and bran
 ### How to do a release
 1. Force push your content onto `releases/v1` branch.
 2. Build the artifact with `npm install` and `npm run build`.
+3. Add required lib and node_modules for dependencies using `git add lib node_modules -f`
 3. Add a new commit again with `git add .` and `git commit -m "<message>"`
 4. Git push the latest commit with the artifact onto `releases/v1`
 5. Tag the latest commit with `git tag -m "v1.x.x" -a "v1.x.x"`
