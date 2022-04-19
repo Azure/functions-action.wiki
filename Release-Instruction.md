@@ -18,7 +18,7 @@ The GitHub Host Runners only care about your GitHub repository location and bran
 $ git checkout releases/v1
 $ git merge master # there shouldn't be any conflicts
 $ npm install
-$ npm build
+$ npm run build
 $ git add .
 $ git commit -m "Updating node_modules and lib files"
 $ git push origin releases/v1
