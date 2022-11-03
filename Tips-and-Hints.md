@@ -1,6 +1,6 @@
-### Node 12 LTS is out of maintenance
-1. Update your local Node to the latest LTS version.
-2. Update action.yml **node12** and point to the new node version
+### Node 16 
+1. Update your local Node version to Node 16.
+2. Update action.yml **node16** and point to the new node version
 
 ### Test GitHub Action with custom version
 1. In your own fork, build the branch with `npm install` and `npm run build`
