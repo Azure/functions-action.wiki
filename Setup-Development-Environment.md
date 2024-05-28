@@ -1,5 +1,5 @@
 ### Prerequisites
-1. Node 16.x LTS
+1. Node 20.x LTS
 2. Git
 3. Owner-role access to this repository
 
